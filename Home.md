@@ -5,7 +5,7 @@ The goal of the project is to create a functional, large-format 3D printer using
 
 # General Specs  
 Print volume: 2000mm x 1000mm x 1000mm  
-Print Head: E3D SuperVolcano, watercooled Titan Extruder
+Print Head: E3D SuperVolcano, watercooled Titan Extruder  
 Control System: Duet3 6HC  
 Drivers: X and Y - Belt drive; Z - 6 independently controlled lead screws  
 Bed Heater: 8 zones  
